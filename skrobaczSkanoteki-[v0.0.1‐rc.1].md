@@ -1,6 +1,6 @@
-# skrobaczSkanoteki - wersja powłokowa
+# skrobaczSkanoteki - wersja powłokowa - wersja v0.0.1-rc.1 - **_2024-06-21T19:21 CET_**
 
-![IKONA](./icons/icon.png)
+![IKONA](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/e296a5826d1871f30768cc64a4b1a60d97abc5f6/icons/icon.png)
 
 **Ta wersja programu charakteryzuje się minimalistyczną funkcjonalnością dzięki temu jest lżejsza. (już działa).**
 
@@ -10,7 +10,7 @@ Dodatkowo równolegle do tej wersji występuje wersja graficzna - która charakt
 
 ## 1. Pobieranie programu skrobaczSkanoteki w wersji powłokowej
 
-![pobieranie programu](./docs/pobieranie-programu-skrobaczskanoteki-(powłokowy).webp)
+![pobieranie programu](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/pobieranie-programu-skrobaczskanoteki-(powłokowy).webp)
 
 **W celu użycia programu, udajemy się na [stronę pobierania programu (https://github.com/j-Cis/skorobaczSkanoteki/releases)](https://github.com/j-Cis/skorobaczSkanoteki/releases) należy zwrócić szczególną uwagę czy w nawiasie przy danej wersji jest dopisek `(powłokowy)` czy `(graficzny)` są to 2 różne gałęzie programu, z nieco inną koncepcją.**
 
@@ -72,13 +72,13 @@ JEDNOSTKA_LATA_DO = 1804
 
 ### Krok 1
 
-![Krok 1](./docs/nowe-zadanie-krok-1.webp)
+![Krok 1](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/nowe-zadanie-krok-1.webp)
 
 ─-
 
 ### Krok 2
 
-![Krok 2](./docs/nowe-zadanie-krok-2.webp)
+![Krok 2](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/nowe-zadanie-krok-2.webp)
 
 **Teraz otwieramy edytor tekstu, może być systemowy notatnik, a najlepiej jakby był to vsCODE. Następnie w nowym pliku tekstowym, wklejamy, uprzednio skopiowaną zawartość naszego `<tbody>` i dla bezpieczeństwa zapisujemy plik.**
 
@@ -90,7 +90,7 @@ JEDNOSTKA_LATA_DO = 1804
 
 **INSTALACJA (OPCJONALNA) PROGRAMU vsCODE,ZOSTAŁA OPISANA W PUNKCIE: "`DODATEK C`, PONIŻEJ"**
 
-![Krok 3](./docs/nowe-zadanie-krok-3.webp)
+![Krok 3](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/nowe-zadanie-krok-3.webp)
 
 **Tekst który należy wpisać do okna wyszukiwania, można wygodnie skopiować sobie z tego miejsca `(?<=href=["|'])(.*?)(?=["|'])`  a następnie w oknie wyszukiwania wkleić. NALEŻY PAMIĘTAĆ O ZAZNACZENIU OPCJI "RegEx" KTÓRĄ NA GRAFICE POWYZEJ OZNACZYŁEM NA RÓŻOWO Z NUMEREM 3.**
 
@@ -98,13 +98,13 @@ JEDNOSTKA_LATA_DO = 1804
 
 ### Krok 4
 
-![Krok 4](./docs/nowe-zadanie-krok-4.webp)
+![Krok 4](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/nowe-zadanie-krok-4.webp)
 
 ─-
 
 ### Krok 5
 
-![Krok 5](./docs/nowe-zadanie-krok-5.webp)
+![Krok 5](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/nowe-zadanie-krok-5.webp)
 
 **W okienku znajdź wpisujemy  `index.php`  natomiast w oknie zamień w tym przypadku  `https://sadowe.genealodzy.pl/index.php`  to co tu wpisujemy zależy od tego co uzyskamy w 4 kroku.**
 
@@ -112,7 +112,7 @@ JEDNOSTKA_LATA_DO = 1804
 
 ### Krok 6
 
-![Krok 6](./docs/nowe-zadanie-krok-6.webp)
+![Krok 6](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/nowe-zadanie-krok-6.webp)
 
 **W okienku znajdź wpisujemy średnik  `;`  natomiast w oknie zamień wpisujemy  `&`  znak end.**
 
@@ -120,7 +120,7 @@ JEDNOSTKA_LATA_DO = 1804
 
 ### Krok 7
 
-![Krok 7](./docs/nowe-zadanie-krok-7.webp)
+![Krok 7](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/nowe-zadanie-krok-7.webp)
 
 **W okienku znajdź wpisujemy średnik  `http`  natomiast w oknie zamień wpisujemy `|  "http` (bez znaku `|` został on użyty tylko po to bo zwrócić uwage na odstęp - 2 spacje) należy zwrócić uwagę na to że znak cudzysłowu poprzedzają 2 spacje, jest to bardzo istotne.**
 
@@ -128,7 +128,7 @@ JEDNOSTKA_LATA_DO = 1804
 
 ### Krok 8
 
-![Krok 8](./docs/nowe-zadanie-krok-8.webp)
+![Krok 8](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/nowe-zadanie-krok-8.webp)
 
 **W okienku znajdź wpisujemy średnik  `.jpg`  natomiast w oknie zamień  `.jpg",`  wpisujemy.**
 
@@ -191,11 +191,11 @@ Jeśli nie korzystałeś / korzystałaś nigdy z  powłoki systemowej (zwanej te
 
 **Praca programu na grafice poniżej**
 
-![praca programu](./docs/praca-programu-skrobaczskanoteki-(powłokowy).webp)
+![praca programu](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/praca-programu-skrobaczskanoteki-(powłokowy).webp)
 
 **Rezultaty pracy programu na grafice poniżej**
 
-![praca programu](./docs/rezultat-programu-skrobaczskanoteki-(powłokowy).webp)
+![praca programu](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/rezultat-programu-skrobaczskanoteki-(powłokowy).webp)
 
 ─-
 ─-
@@ -212,19 +212,19 @@ Poniższe grafiki ukazują jak uruchomić z uprawnieniem administratorskim, do z
 
 **Metoda 1**
 
-![Metoda 1](./docs/powłoka-powershell-otwieranie-metoda-1.webp)
+![Metoda 1](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/powłoka-powershell-otwieranie-metoda-1.webp)
 
 ─-
 
 **Metoda 2**
 
-![Metoda 2](./docs/powłoka-powershell-otwieranie-metoda-2.webp)
+![Metoda 2](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/powłoka-powershell-otwieranie-metoda-2.webp)
 
 ─-
 
 **Metoda 3 i 4**
 
-![Metoda 3 i 4](./docs/powłoka-powershell-otwieranie-metoda-3i4.webp)
+![Metoda 3 i 4](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/powłoka-powershell-otwieranie-metoda-3i4.webp)
 
 ─-
 
@@ -249,7 +249,7 @@ Jeżeli posiada się starszy system Windows, lub jakikolwiek inny system operacy
 
 Trzeba wejść na [stronę pobierania **PowerShell 7** (https://github.com/PowerShell/powershell/releases)](https://github.com/PowerShell/powershell/releases) Następnie wybrać wersję dla naszego sytemu.
 
-![Pobieranie PowerShell - 7](./docs/powłoka-powershell-7-pobieranie.webp)
+![Pobieranie PowerShell - 7](https://raw.githubusercontent.com/j-Cis/skorobaczSkanoteki/24db20ad5a0471fabfb0700ba18fec7166aa3965/docs/powłoka-powershell-7-pobieranie.webp)
 
 Po instalacji może okazać się że będzie potrzeba uruchomienia ponownie komputera, w Windows 10 i 11, nie jest to wymagane.
 
@@ -346,7 +346,6 @@ Program działa na zasadzie asynchronicznej pętli sterowanej plikiem z zadaniem
 >   ├─. [docs]  . . . . . . . . . . . . . . . . # folder z plikami graficznymi z tej dokumentacji;
 >   ├─. [tasks] . . . . . . . . . . . . . . . . # folder z zadaniami, do wykonania w programie;
 >   ├─. [download]  . . . . . . . . . . . . . . # folder w którym będą zapisywane pobierane skany;
->   ├─. [icons] . . . . . . . . . . . . . . . . # folder z ikonami;
 >   ├─. [.vscode] . . . . . . . . . . . . . . . # folder z ustawieniami programu vsCODE;
 >   └─. .gitignore  . . . . . . . . . . . . . . # plik mówiący czego mielibyśmy nie wysyłać na serwer, gdyby chcielibyśmy nanieść na program poprawkę;
 > ```
